@@ -19,7 +19,7 @@
 ## ۳. اتصال Pages به GitHub
 1. در Cloudflare از **Workers & Pages → Create → Pages → Connect to Git** استفاده کنید.
 2. مخزن `nikanazimi1393-design/media-from-nurnik.ir` را انتخاب کنید.
-3. چون سایت فعلاً HTML/CSS/JS ساده است، Build command را خالی بگذارید و Build output directory را روی `/` قرار دهید.
+3. چون سایت فعلاً HTML/CSS/JS ساده است، Build command را خالی بگذارید و Build output directory را روی `.` قرار دهید (ریشه‌ی مخزن).
 4. پس از اولین Deploy، دامنه‌ی سفارشی `media.nurnik.ir` را از بخش Custom domains اضافه کنید.
 
 ## ۴. بررسی API

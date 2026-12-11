@@ -1,0 +1,11 @@
+# Copy the D1 binding settings into Cloudflare Pages > Settings > Functions.
+# For local development, create a wrangler.toml from this example and replace the database_id.
+
+name = "noor-nik-media"
+compatibility_date = "2026-12-11"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "noor-nik-media"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"

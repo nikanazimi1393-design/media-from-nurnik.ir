@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <meta name="description" content="نور نیک؛ مجله‌ای برای خواندن، کشف کردن و یاد گرفتن درباره فناوری، دانش، تاریخ، هنر و فرهنگ.">
+  <title>نور نیک | مجله‌ای برای کشف</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="صفحه اصلی نور نیک"><span class="brand-mark">ن</span><span>نور نیک</span></a>
+    <nav aria-label="ناوبری اصلی">
+      <a href="#latest">تازه‌ها</a><a href="#categories">دسته‌بندی‌ها</a><a href="#suggested">پیشنهادها</a>
+    </nav>
+    <div class="account-actions"><button class="btn btn-ghost" id="loginBtn">ورود</button><button class="btn btn-primary" id="signupBtn">ساخت حساب</button></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">مجله و کتابخانه‌ی آنلاین</span>
+        <h1>هر روز، <span>چیزی تازه</span> برای کشف کردن.</h1>
+        <p>از فناوری و بازی‌ها تا تاریخ، دانش، هنر و جامعه؛ اینجا جایی برای خواندن، یادگرفتن و دنبال‌کردن موضوعات مورد علاقه‌ات است.</p>
+        <a class="btn btn-primary hero-link" href="#latest">مطالعه‌ی مطالب <span aria-hidden="true">←</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="glow">N</div><span class="spark spark-a">✦</span><span class="spark spark-b">✧</span></div>
+    </section>
+    <section class="section" id="categories">
+      <div class="section-heading"><div><span class="eyebrow">موضوعات گوناگون</span><h2>از کجا شروع کنیم؟</h2></div><p>موضوع مورد علاقه‌ات را انتخاب کن.</p></div>
+      <div class="category-grid">
+        <a class="category-card" href="#latest"><span>⌘</span><b>فناوری</b><small>دنیای دیجیتال و نوآوری</small></a>
+        <a class="category-card" href="#latest"><span>◈</span><b>بازی‌ها</b><small>بازی، صنعت و سرگرمی</small></a>
+        <a class="category-card" href="#latest"><span>⌂</span><b>دانش</b><small>علم و دانستنی‌ها</small></a>
+        <a class="category-card" href="#latest"><span>▤</span><b>تاریخ</b><small>روایت گذشته و تمدن‌ها</small></a>
+        <a class="category-card" href="#latest"><span>✳</span><b>هنر و فرهنگ</b><small>ایده‌ها و آثار خلاقانه</small></a>
+        <a class="category-card" href="#latest"><span>◎</span><b>جامعه</b><small>نگاهی به جهان امروز</small></a>
+      </div>
+    </section>
+    <section class="section" id="suggested">
+      <div class="section-heading"><div><span class="eyebrow">برای تو</span><h2>مطالب پیشنهادی</h2></div><span class="muted">پیشنهادها با توجه به علایقت شخصی‌سازی می‌شوند.</span></div>
+      <div class="empty-state"><span class="empty-icon">✦</span><h3>به‌زودی پیشنهادهای خواندنی</h3><p>با اضافه شدن مقاله‌ها و راه‌اندازی حساب کاربری، پیشنهادهای مرتبط اینجا نمایش داده می‌شوند.</p></div>
+    </section>
+    <section class="section" id="latest">
+      <div class="section-heading"><div><span class="eyebrow">کتابخانه‌ی نور نیک</span><h2>تازه‌ترین مطالب</h2></div><span class="muted">مطالب جدید به‌زودی منتشر می‌شوند.</span></div>
+      <div class="empty-state"><span class="empty-icon">▤</span><h3>هنوز مقاله‌ای منتشر نشده</h3><p>این بخش محل نمایش مقاله‌ها، زمان مطالعه و وضعیت خواندن آن‌هاست.</p></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">ن</span><span>نور نیک</span></a><p>جایی برای کنجکاوی، مطالعه و کشف.</p><small>© نور نیک</small></footer>
+  <dialog id="accountDialog"><form method="dialog" class="dialog-card"><button class="dialog-close" aria-label="بستن">×</button><span class="eyebrow">حساب کاربری نور نیک</span><h2 id="dialogTitle">ورود به حساب</h2><p>بخش حساب کاربری در مرحله‌ی بعد به سرویس امن ورود متصل می‌شود.</p><label>ایمیل<input type="email" placeholder="name@example.com" disabled></label><label>گذرواژه<input type="password" placeholder="پس از راه‌اندازی فعال می‌شود" disabled></label><button class="btn btn-primary" disabled>به‌زودی فعال می‌شود</button><small>ورود با گوگل نیز پس از راه‌اندازی سرویس احراز هویت اضافه خواهد شد.</small></form></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
